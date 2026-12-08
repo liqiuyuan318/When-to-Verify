@@ -1,0 +1,237 @@
+{
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "torch_version": "1.13.1+cu117"
+  },
+  "D_i_runs": [
+    {
+      "tokenize_seconds": 0.16323963180184364,
+      "forward_seconds": 2.3870858065783978,
+      "total_seconds": 2.5503254383802414,
+      "peak_gpu_memory_mb": 1280.39404296875
+    },
+    {
+      "tokenize_seconds": 0.14702318981289864,
+      "forward_seconds": 2.3238979019224644,
+      "total_seconds": 2.470921091735363,
+      "peak_gpu_memory_mb": 1280.39404296875
+    },
+    {
+      "tokenize_seconds": 0.140002753585577,
+      "forward_seconds": 2.325508628040552,
+      "total_seconds": 2.465511381626129,
+      "peak_gpu_memory_mb": 1280.39404296875
+    },
+    {
+      "tokenize_seconds": 0.14016273245215416,
+      "forward_seconds": 2.3419226333498955,
+      "total_seconds": 2.4820853658020496,
+      "peak_gpu_memory_mb": 1280.39404296875
+    },
+    {
+      "tokenize_seconds": 0.27630048617720604,
+      "forward_seconds": 2.3278224244713783,
+      "total_seconds": 2.6041229106485844,
+      "peak_gpu_memory_mb": 1280.39404296875
+    }
+  ],
+  "Full_D_e_runs": [
+    {
+      "tokenize_seconds": 0.779458824545145,
+      "forward_seconds": 17.85905361920595,
+      "total_seconds": 18.638512443751097,
+      "peak_gpu_memory_mb": 2358.01123046875
+    },
+    {
+      "tokenize_seconds": 0.7441045977175236,
+      "forward_seconds": 17.94532822445035,
+      "total_seconds": 18.689432822167873,
+      "peak_gpu_memory_mb": 2358.01123046875
+    },
+    {
+      "tokenize_seconds": 0.7403931505978107,
+      "forward_seconds": 18.09594612568617,
+      "total_seconds": 18.83633927628398,
+      "peak_gpu_memory_mb": 2358.01123046875
+    },
+    {
+      "tokenize_seconds": 0.7410527616739273,
+      "forward_seconds": 18.202077887952328,
+      "total_seconds": 18.943130649626255,
+      "peak_gpu_memory_mb": 2358.01123046875
+    },
+    {
+      "tokenize_seconds": 0.7307855822145939,
+      "forward_seconds": 18.316790487617254,
+      "total_seconds": 19.047576069831848,
+      "peak_gpu_memory_mb": 2358.01123046875
+    }
+  ],
+  "policies": {
+    "random": {
+      "router_seconds": [
+        0.0005411207675933838,
+        0.0001466907560825348,
+        0.00011334195733070374,
+        0.00010089203715324402,
+        0.00010201334953308105
+      ],
+      "D_e_runs": [
+        {
+          "tokenize_seconds": 0.39910807833075523,
+          "forward_seconds": 11.332446336746216,
+          "total_seconds": 11.731554415076971,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.3986744359135628,
+          "forward_seconds": 11.367816891521215,
+          "total_seconds": 11.766491327434778,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.5041281916201115,
+          "forward_seconds": 11.393867198377848,
+          "total_seconds": 11.89799538999796,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.3912591151893139,
+          "forward_seconds": 11.4229616522789,
+          "total_seconds": 11.814220767468214,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.4019515849649906,
+          "forward_seconds": 11.43317050486803,
+          "total_seconds": 11.835122089833021,
+          "peak_gpu_memory_mb": 2358.01123046875
+        }
+      ]
+    },
+    "risk": {
+      "router_seconds": [
+        8.675456047058105e-05,
+        8.99098813533783e-05,
+        7.755681872367859e-05,
+        7.194653153419495e-05,
+        6.746873259544373e-05
+      ],
+      "D_e_runs": [
+        {
+          "tokenize_seconds": 0.3806866370141506,
+          "forward_seconds": 10.873253934085369,
+          "total_seconds": 11.25394057109952,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.38303839415311813,
+          "forward_seconds": 10.88794568553567,
+          "total_seconds": 11.270984079688787,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.38641922548413277,
+          "forward_seconds": 10.90961867570877,
+          "total_seconds": 11.296037901192904,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.37598085403442383,
+          "forward_seconds": 10.935900136828423,
+          "total_seconds": 11.311880990862846,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.3820073567330837,
+          "forward_seconds": 10.96321752667427,
+          "total_seconds": 11.345224883407354,
+          "peak_gpu_memory_mb": 2358.01123046875
+        }
+      ]
+    },
+    "uncertainty": {
+      "router_seconds": [
+        0.00011792778968811035,
+        0.00010181963443756104,
+        0.0001011677086353302,
+        8.815154433250427e-05,
+        8.508935570716858e-05
+      ],
+      "D_e_runs": [
+        {
+          "tokenize_seconds": 0.3894549272954464,
+          "forward_seconds": 10.808682665228844,
+          "total_seconds": 11.19813759252429,
+          "peak_gpu_memory_mb": 2292.41357421875
+        },
+        {
+          "tokenize_seconds": 0.39466817677021027,
+          "forward_seconds": 10.816458445042372,
+          "total_seconds": 11.211126621812582,
+          "peak_gpu_memory_mb": 2292.41357421875
+        },
+        {
+          "tokenize_seconds": 0.3864002674818039,
+          "forward_seconds": 10.831001739948988,
+          "total_seconds": 11.217402007430792,
+          "peak_gpu_memory_mb": 2292.41357421875
+        },
+        {
+          "tokenize_seconds": 0.382740069180727,
+          "forward_seconds": 10.842905174940825,
+          "total_seconds": 11.225645244121552,
+          "peak_gpu_memory_mb": 2292.41357421875
+        },
+        {
+          "tokenize_seconds": 0.38717662543058395,
+          "forward_seconds": 10.845239039510489,
+          "total_seconds": 11.232415664941072,
+          "peak_gpu_memory_mb": 2292.41357421875
+        }
+      ]
+    },
+    "learned": {
+      "router_seconds": [
+        0.03163380175828934,
+        0.04105067998170853,
+        0.04154631868004799,
+        0.041737694293260574,
+        0.04157840088009834
+      ],
+      "D_e_runs": [
+        {
+          "tokenize_seconds": 0.38579486683011055,
+          "forward_seconds": 11.307541579008102,
+          "total_seconds": 11.693336445838213,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.39285001903772354,
+          "forward_seconds": 11.317730572074652,
+          "total_seconds": 11.710580591112375,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.37962398305535316,
+          "forward_seconds": 11.323526691645384,
+          "total_seconds": 11.703150674700737,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.37943845242261887,
+          "forward_seconds": 11.336345981806517,
+          "total_seconds": 11.715784434229136,
+          "peak_gpu_memory_mb": 2358.01123046875
+        },
+        {
+          "tokenize_seconds": 0.38083550706505775,
+          "forward_seconds": 11.361944422125816,
+          "total_seconds": 11.742779929190874,
+          "peak_gpu_memory_mb": 2358.01123046875
+        }
+      ]
+    }
+  }
+}

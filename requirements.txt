@@ -1,0 +1,6 @@
+# CPU score replay and router fitting. Validated with CPython 3.8.20.
+numpy==1.21.1
+scipy==1.6.1
+pandas==2.0.3
+scikit-learn==1.0.2
+matplotlib==3.7.5
